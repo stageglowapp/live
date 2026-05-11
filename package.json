@@ -1,0 +1,12 @@
+{
+  "name": "stageglow-live-server",
+  "version": "1.0.0",
+  "description": "StageGlow WebRTC signaling server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2"
+  }
+}
