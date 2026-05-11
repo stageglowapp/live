@@ -1,7 +1,7 @@
 {
   "name": "stageglow-live-server",
   "version": "1.0.0",
-  "description": "StageGlow WebRTC signaling server",
+  "description": "live-production-7979.up.railway.app",
   "main": "server.js",
   "scripts": {
     "start": "node server.js"
